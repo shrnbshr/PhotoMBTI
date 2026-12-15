@@ -33,10 +33,50 @@
 答完第 20 题后，应用会根据整套作答倾向匹配 20 种摄影圈人格之一——比如偏爱咖啡馆与胶片模拟直出的 **富士滤镜党**、扛着长焦大炮在野外蹲守的 **尼康打鸟佬**、把机身当工艺品擦拭的 **徕卡抚摸党**，此外还有索尼拍妹佬、索尼风光佬、佳能老法师、理光扫街侠、松下视频佬、哈苏中画幅巨佬等流派。每种人格都有独立的主题渐变配色、图标与玩梗文案；想换一套思路重测，点 **再测一次** 即可重新开始。
 
 <p align="center">
-  <a href="docs/screenshots/result-fuji.png"><img src="docs/screenshots/result-fuji.png" width="31%" alt="「富士滤镜党」人格结果卡"></a>
-  <a href="docs/screenshots/result-nikon-bird.png"><img src="docs/screenshots/result-nikon-bird.png" width="31%" alt="「尼康打鸟佬」人格结果卡"></a>
-  <a href="docs/screenshots/result-leica.png"><img src="docs/screenshots/result-leica.png" width="31%" alt="「徕卡抚摸党」人格结果卡"></a>
+  <a href="docs/screenshots/results/fuji_hipster.png"><img src="docs/screenshots/results/fuji_hipster.png" width="31%" alt="「富士滤镜党」人格结果卡"></a>
+  <a href="docs/screenshots/results/nikon_bird.png"><img src="docs/screenshots/results/nikon_bird.png" width="31%" alt="「尼康打鸟佬」人格结果卡"></a>
+  <a href="docs/screenshots/results/leica_rich.png"><img src="docs/screenshots/results/leica_rich.png" width="31%" alt="「徕卡抚摸党」人格结果卡"></a>
 </p>
+
+<details>
+<summary>展开查看全部 20 种人格结果卡图鉴（点击单卡可看原图）</summary>
+
+<p align="center">
+  <a href="docs/screenshots/results/fuji_hipster.png"><img src="docs/screenshots/results/fuji_hipster.png" width="23.5%" alt="富士滤镜党"></a>
+  <a href="docs/screenshots/results/nikon_bird.png"><img src="docs/screenshots/results/nikon_bird.png" width="23.5%" alt="尼康打鸟佬"></a>
+  <a href="docs/screenshots/results/leica_rich.png"><img src="docs/screenshots/results/leica_rich.png" width="23.5%" alt="徕卡抚摸党"></a>
+  <a href="docs/screenshots/results/sony_landscape.png"><img src="docs/screenshots/results/sony_landscape.png" width="23.5%" alt="索尼风光佬"></a>
+</p>
+
+<p align="center">
+  <a href="docs/screenshots/results/sony_portrait.png"><img src="docs/screenshots/results/sony_portrait.png" width="23.5%" alt="索尼拍妹佬"></a>
+  <a href="docs/screenshots/results/panasonic_video.png"><img src="docs/screenshots/results/panasonic_video.png" width="23.5%" alt="松下视频佬"></a>
+  <a href="docs/screenshots/results/hasselblad_medium.png"><img src="docs/screenshots/results/hasselblad_medium.png" width="23.5%" alt="哈苏中画幅巨佬"></a>
+  <a href="docs/screenshots/results/ricoh_street.png"><img src="docs/screenshots/results/ricoh_street.png" width="23.5%" alt="理光扫街侠"></a>
+</p>
+
+<p align="center">
+  <a href="docs/screenshots/results/canon_master.png"><img src="docs/screenshots/results/canon_master.png" width="23.5%" alt="佳能老法师"></a>
+  <a href="docs/screenshots/results/zeiss_manual.png"><img src="docs/screenshots/results/zeiss_manual.png" width="23.5%" alt="蔡司光学信徒"></a>
+  <a href="docs/screenshots/results/fuji_street.png"><img src="docs/screenshots/results/fuji_street.png" width="23.5%" alt="富士街头诗人"></a>
+  <a href="docs/screenshots/results/film_classic.png"><img src="docs/screenshots/results/film_classic.png" width="23.5%" alt="银盐胶片信徒"></a>
+</p>
+
+<p align="center">
+  <a href="docs/screenshots/results/canon_portrait.png"><img src="docs/screenshots/results/canon_portrait.png" width="23.5%" alt="佳能人像甜妹控"></a>
+  <a href="docs/screenshots/results/dji_aerial.png"><img src="docs/screenshots/results/dji_aerial.png" width="23.5%" alt="大疆上帝视角"></a>
+  <a href="docs/screenshots/results/nikon_landscape.png"><img src="docs/screenshots/results/nikon_landscape.png" width="23.5%" alt="尼康风光铁汉"></a>
+  <a href="docs/screenshots/results/pentax_soul.png"><img src="docs/screenshots/results/pentax_soul.png" width="23.5%" alt="宾得灵魂画师"></a>
+</p>
+
+<p align="center">
+  <a href="docs/screenshots/results/sony_macro.png"><img src="docs/screenshots/results/sony_macro.png" width="23.5%" alt="索尼微距数毛党"></a>
+  <a href="docs/screenshots/results/olympus_travel.png"><img src="docs/screenshots/results/olympus_travel.png" width="23.5%" alt="奥巴旅行特工"></a>
+  <a href="docs/screenshots/results/iphone_pro.png"><img src="docs/screenshots/results/iphone_pro.png" width="23.5%" alt="手机摄影艺术家"></a>
+  <a href="docs/screenshots/results/sigma_sharp.png"><img src="docs/screenshots/results/sigma_sharp.png" width="23.5%" alt="适马健身器材党"></a>
+</p>
+
+</details>
 
 ## 技术栈
 - React 19
