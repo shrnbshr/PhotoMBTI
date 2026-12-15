@@ -1,4 +1,4 @@
-# 摄影佬人格测试 - PhotoMBTI
+<h1 align="center">摄影佬人格测试 - PhotoMBTI</h1>
 
 测试网站：[PhotoMBTI](https://photombti.dpdns.org)
 
